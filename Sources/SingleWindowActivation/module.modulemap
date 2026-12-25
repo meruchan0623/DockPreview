@@ -1,0 +1,5 @@
+module SingleWindowActivation {
+    header "SingleWindowActivation.h"
+    link framework "ApplicationServices"
+    export *
+}
